@@ -1,0 +1,21 @@
+Titanic Survival Prediction
+
+## Project Overview
+Predicted survival of Titanic passengers using machine learning.
+
+## Dataset
+891 passengers, 12 features — from Kaggle
+
+## Steps
+1. Loaded and explored the data
+2. Cleaned missing values
+3. Visualised key patterns
+4. Built Decision Tree model
+
+## Key Findings
+- Female passengers had 74% survival rate vs 18% for males
+- First class passengers survived more than third class
+- Sex, Age and Fare were also important factors
+
+## Model Accuracy
+Decision Tree — 80%
