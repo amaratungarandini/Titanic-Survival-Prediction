@@ -34,6 +34,3 @@ Built as part of my Data Science learning journey.
 ## Model Performance
 - Model used: Decision Tree Classifier
 - Accuracy: 80%
-
-## Author
-Randini Amarathunga.
